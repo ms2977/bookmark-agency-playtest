@@ -1,6 +1,6 @@
 /* Built separately: never concatenate this worker into the application bundle. */
 'use strict';
-const ROOT=new URL('./',self.location.href),PREFIX='ba-shell-'+encodeURIComponent(ROOT.pathname)+'-',CACHE=PREFIX+'e8e646dbd9db2fec6c72',FILES={"index.html": "eef5dae7e2f788222c2fe1eb634c171702401b5fae212b51a38c75c843d0fa7e", "manifest.webmanifest": "24183ccdaf123686805b529efaef8a8a766fd94853566e5cc9e33b6bf99abcca", "packs/catalog.json": "8308dcd5ad2d628ecc4e94f5214610000cd1f807ad913f90fe7d46d82b4d3633", "icons/bookmark-192.png": "0da186bb4d842fe7dfc6757abc70efe735a742f2a56e8d3c8d566a42cbf1a067", "icons/bookmark-512.png": "776bfb5278682ace1d7cdca894e8ace13220f378c9dd0b8e1bd548d8cf9685c6"};
+const ROOT=new URL('./',self.location.href),PREFIX='ba-shell-'+encodeURIComponent(ROOT.pathname)+'-',CACHE=PREFIX+'c16d293ae4687423cc9f',FILES={"index.html": "a2a59748abdb928dad702d852ab20e419c83023dffd60e486f2af19aecee5f3d", "manifest.webmanifest": "24183ccdaf123686805b529efaef8a8a766fd94853566e5cc9e33b6bf99abcca", "packs/catalog.json": "f6be4900a2ba0d167aaffc402c493248d420b72a83b0ff4c4f10abd871d27a15", "icons/bookmark-192.png": "0da186bb4d842fe7dfc6757abc70efe735a742f2a56e8d3c8d566a42cbf1a067", "icons/bookmark-512.png": "776bfb5278682ace1d7cdca894e8ace13220f378c9dd0b8e1bd548d8cf9685c6"};
 const url=path=>new URL(path,ROOT).href;
 const sha=async buffer=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',buffer)),n=>n.toString(16).padStart(2,'0')).join('');
 self.addEventListener('install',event=>event.waitUntil((async()=>{
